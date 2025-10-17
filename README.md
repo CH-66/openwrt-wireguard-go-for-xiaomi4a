@@ -13,6 +13,7 @@ GOARCH_ALL="386 amd64 arm arm64 ppc64 ppc64le mips mipsle mips64 mips64le riscv6
 # 教程
 
 ## 1. 编译
+`需要 Go 1.16 及以上版本`
 
 在linux中克隆本项目运行 `./build.sh mipsel_24`，可在项目根目录生成`openwrt-wireguard-go_mipsel_24kc.tgz`
 
